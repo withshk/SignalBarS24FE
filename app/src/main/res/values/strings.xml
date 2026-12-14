@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">신호바 S24FE</string>
+    <string name="tile_label">신호바</string>
+    <string name="accessibility_service_description">상태 표시줄에 One UI 스타일의 5G/LTE 신호 아이콘을 표시하고, 배경 밝기에 맞춰 색상을 자동 조절합니다.</string>
+</resources>
